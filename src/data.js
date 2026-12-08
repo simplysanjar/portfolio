@@ -15,11 +15,73 @@ export const profile = {
 
 // level: 1..5 (3 = intermediate)
 export const skillGroups = [
-  { title: ['Programming Languages', 'Забонҳои Барноманависӣ', 'Языки программирования'], items: [['Python', 3]] },
-  { title: ['Frameworks', 'Фреймворкҳо', 'Фреймворки'], items: [['FastAPI', 3]] },
-  { title: ['Tools', 'DevOps ва абзорҳо', 'DevOps и инструменты'], items: [['Docker', 3], ['Render', 3]] },
-  { title: ['Backend Development', 'Таҳияи қисми серверӣ', 'Бэкенд-разработка'], items: [['API & REST API', 3], ['HTTP / HTTPS', 3], ['Docker', 3], ['Git / GitHub', 3]] },
-  { title: ['Databases', 'Пойгоҳҳои додаҳо', 'Базы данных'], items: [['MongoDB', 3]] },
+  {
+    title: [
+      'Programming Languages',
+      'Забонҳои барномасозӣ',
+      'Языки программирования'
+    ],
+    items: [
+      ['Python', 3],
+    ]
+  },
+  {
+    title: [
+      'Backend Development',
+      'Таҳияи қисми серверӣ',
+      'Backend-разработка'
+    ],
+    items: [
+      ['FastAPI', 3],
+      ['REST APIs', 3],
+      ['WebSocket', 3],
+    ]
+  },
+  {
+    title: [
+      'Databases',
+      'Пойгоҳҳои додаҳо',
+      'Базы данных'
+    ],
+    items: [
+      ['MongoDB', 3],
+      ['PyMongo', 3],
+    ]
+  },
+  {
+    title: [
+      'Tools & Version Control',
+      'Абзорҳо ва идоракунии версияҳо',
+      'Инструменты и контроль версий'
+    ],
+    items: [
+      ['Git', 3],
+      ['GitHub', 3],
+      ['Docker', 3],
+    ]
+  },
+  {
+    title: [
+      'Deployment & Infrastructure',
+      'Ҷойгиркунӣ ва зерсохтор',
+      'Развёртывание и инфраструктура'
+    ],
+    items: [
+      ['Linux', 3],
+      ['Render', 3],
+      ['DigitalOcean', 3],
+    ]
+  },
+  {
+    title: [
+      'Networking & Protocols',
+      'Шабакаҳо ва протоколҳо',
+      'Сети и протоколы'
+    ],
+    items: [
+      ['HTTP / HTTPS', 3],
+    ]
+  },
 ]
 
 export const languages = [
